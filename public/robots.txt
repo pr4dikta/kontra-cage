@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL once the official KONTRA CAGE domain is confirmed.
+# Sitemap: https://YOUR-DOMAIN.EXAMPLE/sitemap.xml

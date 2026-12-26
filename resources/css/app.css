@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-display: 'Anton', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    --font-mono: 'Space Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --font-sans: 'Space Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+    html {
+        background-color: #ffffff;
+        color: #000000;
+        font-family: var(--font-mono);
+        scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
+
+    section[id] {
+        scroll-margin-top: 50px;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@layer components {
+    /* Asymmetric gallery layout grid echoing stark streetwear storefronts (58% / 42%) */
+    .kc-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 1024px) {
+        .kc-grid {
+            grid-template-columns: minmax(0, 58%) minmax(0, 42%);
+        }
+    }
+
+    .kc-nav-link {
+        @apply font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-black transition-opacity duration-150 hover:opacity-50;
+    }
+
+    .kc-pill {
+        @apply inline-flex items-center justify-center rounded-[2px] border border-[#d4d4d8] bg-[#f4f4f5] px-5 py-2 font-mono text-[11px] font-normal uppercase tracking-[0.06em] text-black transition-colors duration-150 hover:border-black hover:bg-black hover:text-white;
+    }
+
+    .kc-pill-disabled {
+        @apply inline-flex cursor-not-allowed items-center justify-center rounded-[2px] border border-[#e4e4e7] bg-[#fafafa] px-5 py-2 font-mono text-[11px] font-normal uppercase tracking-[0.06em] text-[#737373];
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+}

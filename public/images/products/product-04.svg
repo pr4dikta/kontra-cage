@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#f6f6f4"/>
+  <rect x="44" y="44" width="512" height="812" fill="none" stroke="#d4d4d0" stroke-width="1.5"/>
+  <polygon points="300,165 470,410 300,655 130,410" fill="#0a0a0a"/>
+  <text x="300" y="448" text-anchor="middle" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="118" fill="#f6f6f4">04</text>
+  <text x="300" y="114" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="4" fill="#000000">KC-04</text>
+  <text x="300" y="750" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#525252">VISUAL PLACEHOLDER</text>
+  <text x="300" y="780" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#8c8c8c">600×900</text>
+</svg>
