@@ -1,6 +1,7 @@
 <?php
 
 return [
+
     'brand' => [
         'name' => 'KONTRA CAGE',
         'short_mark' => 'KC',
@@ -8,25 +9,11 @@ return [
         'hero_eyebrow' => 'OFFICIAL BRAND SHOWCASE',
         'hero_headline' => 'KONTRA CAGE',
         'hero_caption' => 'NEW COLLECTION',
+
         'hero_image' => '/images/hero/header-kontra.jpg.jpeg',
-        'hero_image_alt' => 'KONTRA CAGE raw editorial hero wallpaper placeholder',
+        'hero_image_alt' => 'KONTRA CAGE raw editorial hero wallpaper',
         'hero_image_width' => 1920,
         'hero_image_height' => 1000,
-
-        'hero_image_responsive' => [
-            'desktop' => [
-                'width' => 1920,
-                'height' => 1000,
-            ],
-            'tablet' => [
-                'width' => 1024,
-                'height' => 768,
-            ],
-            'phone' => [
-                'width' => 768,
-                'height' => 1024,
-            ],
-        ],
 
         'hero_slides' => [
             [
@@ -35,11 +22,7 @@ return [
                 'headline' => 'KONTRA CAGE',
                 'caption' => 'WWW-KONTRA-CAGE-FOREVER',
                 'description' => 'BUILT DIFFERENT. MADE TO STAND OUT.',
-                'image' => [
-                    'desktop' => '/images/hero/header-kontra.jpg.jpeg',
-                    'tablet' => '/images/hero/slide-01-tablet.jpg',
-                    'phone' => '/images/hero/slide-01-phone.jpg',
-                ],
+                'image' => '/images/hero/header-kontra.jpg.jpeg',
                 'image_alt' => 'KONTRA CAGE editorial campaign 01',
                 'width' => 1920,
                 'height' => 1000,
@@ -51,11 +34,7 @@ return [
                 'headline' => 'BREAK THE RULES',
                 'caption' => 'STREET CULTURE / NEW DROP',
                 'description' => 'EXPRESS YOURSELF WITHOUT LIMITS.',
-                'image' => [
-                    'desktop' => '/images/hero/header_knt2.jpg',
-                    'tablet' => '/images/hero/slide-02-tablet.jpg',
-                    'phone' => '/images/hero/slide-02-phone.jpg',
-                ],
+                'image' => '/images/hero/header_knt2.jpg',
                 'image_alt' => 'KONTRA CAGE editorial campaign 02',
                 'width' => 1920,
                 'height' => 1000,
@@ -67,11 +46,7 @@ return [
                 'headline' => 'NO LIMITS.',
                 'caption' => 'STAY UNCONVENTIONAL',
                 'description' => 'OWN YOUR STYLE. OWN YOUR IDENTITY.',
-                'image' => [
-                    'desktop' => '/images/hero/header_knt3.jpg',
-                    'tablet' => '/images/hero/slide-03-tablet.jpg',
-                    'phone' => '/images/hero/slide-03-phone.jpg',
-                ],
+                'image' => '/images/hero/header_knt3.jpg',
                 'image_alt' => 'KONTRA CAGE editorial campaign 03',
                 'width' => 1920,
                 'height' => 1000,
@@ -83,17 +58,14 @@ return [
                 'headline' => 'CAGE AREA',
                 'caption' => 'WELCOME GUYS ON CAGE AREA',
                 'description' => 'LOVE ALL CREATURES.',
-                'image' => [
-                    'desktop' => '/images/hero/header_knt4.jpg',
-                    'tablet' => '/images/hero/slide-04-tablet.jpg',
-                    'phone' => '/images/hero/slide-04-phone.jpg',
-                ],
+                'image' => '/images/hero/header_knt4.jpg',
                 'image_alt' => 'KONTRA CAGE editorial campaign 04',
                 'width' => 1920,
                 'height' => 1000,
                 'cta_label' => 'SHOP COLLECTION',
             ],
         ],
+
         'hero_autoplay' => true,
         'hero_interval' => 5000,
 
@@ -102,6 +74,7 @@ return [
         'intro_statement' => 'KONTRA CAGE official brand showcase and product catalog. All purchases are processed exclusively through our official Shopee store.',
         'intro_placeholder_note' => 'Official brand story, positioning, and product focus will be updated here once confirmed by the brand owner.',
     ],
+
 
     'links' => [
         'shopee_store_url' => env('SHOPEE_STORE_URL', 'https://shopee.co.id/kontra.cage'),
