@@ -110,14 +110,14 @@
         @endforeach
 
         {{-- PREVIOUS BUTTON --}}
-        <button type="button" @click="prevSlide()" aria-label="Previous slide" x-show="slides.length > 1"
+        {{-- <button type="button" @click="prevSlide()" aria-label="Previous slide" x-show="slides.length > 1"
             class="absolute left-2 top-1/2 z-20 flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center border border-black/30 bg-white/80 text-black transition-colors hover:border-black hover:bg-black hover:text-white sm:left-4 sm:h-10 sm:w-10 md:left-6 md:h-11 md:w-11">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                 stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"
                 class="h-4 w-4 shrink-0 sm:h-5 sm:w-5" aria-hidden="true">
                 <path d="M15 18L9 12L15 6" />
             </svg>
-        </button>
+        </button> --}}
 
         {{-- NEXT BUTTON --}}
         {{-- <button type="button" @click="nextSlide()" aria-label="Next slide" x-show="slides.length > 1"
