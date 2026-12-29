@@ -46,9 +46,9 @@
 
         {{-- PREVIOUS BUTTON --}}
         <button type="button" @click="prevSlide()" :disabled="slides.length < 2" aria-label="Previous collection slide"
-            class="absolute left-5 top-1/2 z-50 flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-white bg-black/60 text-white hover:bg-white hover:text-black disabled:cursor-not-allowed disabled:opacity-40 md:left-10">
+            class="absolute left-2 top-1/2 z-50 flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center border border-white/80 bg-black/60 text-white transition-colors hover:bg-white hover:text-black disabled:cursor-not-allowed disabled:opacity-40 sm:left-4 sm:h-10 sm:w-10 md:left-6 md:h-11 md:w-11">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" class="h-5 w-5 shrink-0"
+                stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" class="h-4 w-4 shrink-0 sm:h-5 sm:w-5"
                 aria-hidden="true">
                 <path d="M15 18L9 12L15 6" />
             </svg>
@@ -56,9 +56,9 @@
 
         {{-- NEXT BUTTON --}}
         <button type="button" @click="nextSlide()" :disabled="slides.length < 2" aria-label="Next collection slide"
-            class="absolute right-5 top-1/2 z-50 flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-white bg-black/60 text-white hover:bg-white hover:text-black disabled:cursor-not-allowed disabled:opacity-40 md:right-10">
+            class="absolute right-2 top-1/2 z-50 flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center border border-white/80 bg-black/60 text-white transition-colors hover:bg-white hover:text-black disabled:cursor-not-allowed disabled:opacity-40 sm:right-4 sm:h-10 sm:w-10 md:right-6 md:h-11 md:w-11">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" class="h-5 w-5 shrink-0"
+                stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" class="h-4 w-4 shrink-0 sm:h-5 sm:w-5"
                 aria-hidden="true">
                 <path d="M9 18L15 12L9 6" />
             </svg>
@@ -66,13 +66,13 @@
 
         {{-- SLIDE INDICATORS --}}
         <div x-show="slides.length > 1"
-            class="absolute bottom-5 left-1/2 z-50 flex -translate-x-1/2 items-center gap-2">
+            class="absolute bottom-2.5 left-1/2 z-50 flex -translate-x-1/2 items-center gap-1.5 sm:bottom-4 sm:gap-2">
             <template x-for="(slide, index) in slides" :key="slide.id">
                 <button type="button" @click="goToSlide(index)" :aria-label="`Go to collection slide ${index + 1}`"
-                    :aria-current="activeSlide === index ? 'true' : 'false'" class="h-1 transition-all duration-300"
+                    :aria-current="activeSlide === index ? 'true' : 'false'" class="h-1 cursor-pointer transition-all duration-300"
                     :class="activeSlide === index ?
-                        'w-8 bg-white' :
-                        'w-3 bg-white/40 hover:bg-white'"></button>
+                        'w-6 bg-white sm:w-8' :
+                        'w-2.5 bg-white/40 hover:bg-white sm:w-3'"></button>
             </template>
         </div>
 

@@ -10,7 +10,7 @@ return [
         'hero_headline' => 'KONTRA CAGE',
         'hero_caption' => 'NEW COLLECTION',
 
-        'hero_image' => '/images/hero/header-kontra.jpg.jpeg',
+        // 'hero_image' => '/images/hero/header-kontra.jpg.jpeg',
         'hero_image_alt' => 'KONTRA CAGE raw editorial hero wallpaper',
         'hero_image_width' => 1920,
         'hero_image_height' => 1000,
