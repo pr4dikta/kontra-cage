@@ -120,17 +120,17 @@
         </button>
 
         {{-- NEXT BUTTON --}}
-        <button type="button" @click="nextSlide()" aria-label="Next slide" x-show="slides.length > 1"
+        {{-- <button type="button" @click="nextSlide()" aria-label="Next slide" x-show="slides.length > 1"
             class="absolute right-2 top-1/2 z-20 flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center border border-black/30 bg-white/80 text-black transition-colors hover:border-black hover:bg-black hover:text-white sm:right-4 sm:h-10 sm:w-10 md:right-6 md:h-11 md:w-11">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                 stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"
                 class="h-4 w-4 shrink-0 sm:h-5 sm:w-5" aria-hidden="true">
                 <path d="M9 18L15 12L9 6" />
             </svg>
-        </button>
+        </button> --}}
 
         {{-- SLIDE INDICATORS --}}
-        <div x-show="slides.length > 1"
+        {{-- <div x-show="slides.length > 1"
             class="absolute bottom-2.5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-1.5 sm:bottom-4 sm:gap-2">
             <template x-for="(slide, index) in slides" :key="slide.id">
                 <button type="button" @click="goToSlide(index)" :aria-label="`Go to hero slide ${index + 1}`"
@@ -138,7 +138,7 @@
                     class="h-1 cursor-pointer transition-all duration-300"
                     :class="activeSlide === index ? 'w-6 bg-white sm:w-8' : 'w-2.5 bg-white/45 hover:bg-white sm:w-3'"></button>
             </template>
-        </div>
+        </div> --}}
     </div>
 
     {{-- CAPTION --}}
