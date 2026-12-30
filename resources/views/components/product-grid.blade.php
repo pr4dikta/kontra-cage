@@ -29,7 +29,7 @@
     {{-- HORIZONTAL PRODUCT SHOWCASE --}}
     <div class="relative w-full">
         <div x-ref="track" @scroll.passive="update()"
-            class="no-scrollbar flex snap-x snap-mandatory gap-16 overflow-x-auto px-0 scroll-smooth">
+            class="no-scrollbar flex snap-x snap-mandatory kc-grid gap-8 lg:gap-12 overflow-x-auto px-0 scroll-smooth">
             @foreach ($products as $product)
                 <div
                     class="w-[78vw] max-w-[338px] shrink-0 snap-center sm:w-[230px] sm:snap-start lg:w-[224px] xl:w-[calc((100%-20px)/5.5)]">
@@ -39,20 +39,20 @@
         </div>
 
         {{-- LEFT NAVIGATION --}}
-        <button type="button" x-show="canLeft" x-cloak @click="move(-1)" aria-label="Scroll catalog left"
+        {{-- <button type="button" x-show="canLeft" x-cloak @click="move(-1)" aria-label="Scroll catalog left"
             class="hidden h-10 w-10 cursor-pointer items-center justify-center bg-white/85 text-black hover:bg-white sm:absolute sm:left-2 sm:top-[38%] sm:flex sm:-translate-y-1/2">
             <i data-lucide="chevron-left" class="h-4 w-4" aria-hidden="true"></i>
-        </button>
+        </button> --}}
 
         {{-- RIGHT NAVIGATION --}}
-        <button type="button" x-show="canRight" x-cloak @click="move(1)" aria-label="Scroll catalog right"
+        {{-- <button type="button" x-show="canRight" x-cloak @click="move(1)" aria-label="Scroll catalog right"
             class="hidden h-10 w-10 cursor-pointer items-center justify-center bg-white/85 text-black hover:bg-white sm:absolute sm:right-2 sm:top-[38%] sm:flex sm:-translate-y-1/2">
             <i data-lucide="chevron-right" class="h-4 w-4" aria-hidden="true"></i>
-        </button>
+        </button> --}}
     </div>
 
     {{-- SHOP CTA --}}
-    <div class="mt-8 flex justify-center px-5">
+    {{-- <div class="mt-8 flex justify-center px-5">
         @if ($shopeeUrl)
             <a href="{{ $shopeeUrl }}" target="_blank" rel="noopener noreferrer" class="kc-pill gap-1.5">
                 <span>Shop on Shopee</span>
@@ -63,5 +63,5 @@
                 Shop on Shopee — Pending
             </span>
         @endif
-    </div>
+    </div> --}}
 </section>
