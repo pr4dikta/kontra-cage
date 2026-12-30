@@ -71,7 +71,7 @@ return [
 
         'hero_cta_label' => 'SHOP ON SHOPEE',
         'intro_heading' => 'ABOUT',
-        'intro_statement' => 'KONTRA CAGE official brand showcase and product catalog. All purchases are processed exclusively through our official Shopee store.',
+        'intro_statement' => 'Purely Love Make Somethings. Everything starts with something we love. An idea, a feeling, a little curiosity or simply the desire where ordinary things can become something different KONTRA CAGE inspired by everyday life, hatred, music, graphic moodboard and shaped by our own perspective. kontra continues to explore things what i like and delivery to something you can wear.',
         'intro_placeholder_note' => 'Official brand story, positioning, and product focus will be updated here once confirmed by the brand owner.',
     ],
 
