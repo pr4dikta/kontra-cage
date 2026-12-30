@@ -26,7 +26,7 @@
     {{-- Minimal left-aligned 2-line caption 10px below image --}}
     <div
         class="mt-[10px] pl-[3px] space-y-0.5 text-left font-mono text-[11px] font-normal uppercase leading-[1.35] tracking-[0.02em]">
-        <h3 class="text-black">
+        <h3 class="text-black" pl-[3px]>
             @if ($shopUrl)
                 <a href="{{ $shopUrl }}" target="_blank" rel="noopener noreferrer"
                     class="transition-opacity hover:opacity-50">
