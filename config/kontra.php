@@ -168,7 +168,7 @@ return [
             'image_alt' => 'KONTRA CAGE product slot 01 placeholder',
             'width' => 600,
             'height' => 900,
-            'price' => null,
+            'price' => 'Rp 150.000',
             'shopee_url' => null,
             'placeholder' => true,
         ],
