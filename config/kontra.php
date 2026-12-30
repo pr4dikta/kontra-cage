@@ -67,7 +67,7 @@ return [
         ],
 
         'hero_autoplay' => true,
-        'hero_interval' => 700,
+        'hero_interval' => 2500,
 
         'hero_cta_label' => 'SHOP ON SHOPEE',
         'intro_heading' => 'ABOUT',

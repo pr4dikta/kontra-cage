@@ -9,7 +9,7 @@
     activeSlide: 0,
     timer: null,
     autoplay: @js($brand['hero_autoplay'] ?? true),
-    interval: @js($brand['hero_interval'] ?? 700),
+    interval: @js($brand['hero_interval'] ?? 2500),
     touchStartX: 0,
 
     init() {
