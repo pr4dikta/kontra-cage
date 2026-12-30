@@ -7,9 +7,9 @@
             <h2 id="about-heading" class="font-mono text-[11px] font-normal uppercase tracking-[0.06em] text-[#737373]">
                 {{ $brand['intro_heading'] ?? 'ABOUT' }} — {{ $brand['name'] ?? 'KONTRA CAGE' }}
             </h2>
-            <p class="max-w-xl font-mono text-[12px] leading-relaxed text-black">
-                {{ $brand['intro_statement'] }}
-            </p>
+            <div class="space-y-4">
+                {!! nl2br(e($brand['intro_statement'])) !!}
+            </div>
         </div>
 
         <div class="space-y-2 lg:pt-[22px]">
