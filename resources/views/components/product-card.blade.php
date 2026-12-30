@@ -4,7 +4,7 @@
     $shopUrl = $product['resolved_shopee_url'] ?? null;
 @endphp
 
-<article class="group flex h-full w-full flex-col bg-white margin-left-[-1px]">
+<article class="group flex h-full w-full flex-col bg-white">
     {{-- Frameless gallery cutout image (0px radius, no borders/shadows) --}}
     @if ($shopUrl)
         <a href="{{ $shopUrl }}" target="_blank" rel="noopener noreferrer" class="block overflow-hidden bg-[#f6f6f4]"
@@ -25,7 +25,7 @@
 
     {{-- Minimal left-aligned 2-line caption 10px below image --}}
     <div
-        class="mt-[10px] space-y-0.5 text-left font-mono text-[11px] font-normal uppercase leading-[1.35] tracking-[0.02em]">
+        class="mt-[10px] space-y-0.5 text-left font-mono text-[11px] font-normal uppercase leading-[1.35] tracking-[0.02em] margin-left-[3px]">
         <h3 class="text-black">
             @if ($shopUrl)
                 <a href="{{ $shopUrl }}" target="_blank" rel="noopener noreferrer"
