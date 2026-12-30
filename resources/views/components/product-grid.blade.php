@@ -29,7 +29,7 @@
     {{-- HORIZONTAL PRODUCT SHOWCASE --}}
     <div class="relative w-full">
         <div x-ref="track" @scroll.passive="update()"
-            class="no-scrollbar flex snap-x snap-mandatory gap-8 overflow-x-auto pl-2 pr-0 scroll-smooth">
+            class="no-scrollbar flex snap-x snap-mandatory gap-16 overflow-x-auto px-0 scroll-smooth">
             @foreach ($products as $product)
                 <div
                     class="w-[78vw] max-w-[338px] shrink-0 snap-center sm:w-[230px] sm:snap-start lg:w-[224px] xl:w-[calc((100%-20px)/5.5)]">
